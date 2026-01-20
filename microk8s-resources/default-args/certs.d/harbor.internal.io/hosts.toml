@@ -1,0 +1,5 @@
+server = "https://harbor.internal.io"
+
+[host."https://harbor.internal.io"]
+  capabilities = ["pull", "push", "resolve"]
+  skip_verify = true
